@@ -1,4 +1,3 @@
-## Welcome to the CommutEasy wiki!
+# Welcome to the CommutEasy wiki!
 
 ## Our project
-
