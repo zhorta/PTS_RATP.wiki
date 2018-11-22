@@ -1,2 +1,2 @@
-# Welcome to the PTS_RATP wiki!
+## Welcome to the CommutEasy wiki!
 
