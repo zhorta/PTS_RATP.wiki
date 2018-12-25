@@ -3,6 +3,15 @@
 Commuteasy is a complex and innovative urban transport management platform, with optimized access methods, easy to use.
 
 ### Features
+- Display subway/bus/train/RER plans
+- Help the user to find a stop
+- Calculate the trajectories
+- Calculate the duration of the journey
+- Take in account the connections
+- Take in account the problems on the network
+- Display the journey, step-by-step
+- Suggestions about the surroundings (restaurants, places to visit, etc.)
+
 
 ### Innovation
 Applications like Citymapper, Moovit or Google Maps already perfectly fulfill most of the objectives set, this is why it was important for us to make this application innovative compared to all existing ones. Commuteasy will allow you to learn more about the name of the stations of your trip. In addition, cultural tours around museums, monuments and events in the city, will be offered with options to choose from.
