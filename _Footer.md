@@ -15,5 +15,6 @@ The achievement of the desired features requires the recovery, the management an
 
 Then, we thought about the possibility or not to integrate directly all the data into the application to allow its use even if there is no network, which often happens in the subway. However, the amount of data provided by RATP is quite large. 
 
+As for the calculation of the paths, and in particular of the shortest path, we are worked on two algorithms: Dijkstra and A *. We coded them in C # and realized that Dijkstra's algorithm best suited our problem. Indeed the algorithm A * applies in the case where the graph is modelizable by a matrix (which is not an adjacency matrix) in which we can trace the path between two points, while by its complexity , the urban transport network can not be modelized in this way. We have coded these algorithms in order to know how they work, but we may use libraries later.
 
-
+For the development of the web application, we still hesitate between Flask and Django even if Django has some advantages, mainly in terms of management and data recovery, and by being able to switch to a mobile application.
